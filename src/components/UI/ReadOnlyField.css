@@ -1,0 +1,33 @@
+.readonly-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.readonly-field.compact {
+  margin-bottom: 0;
+}
+
+.readonly-label {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0A2351;
+}
+
+.readonly-value {
+  padding: 8px 10px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.9rem;
+  color: #0A2351;
+  background: #eef2fa;
+  border: 1.5px solid #d5dff0;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.readonly-field.compact .readonly-value {
+  padding: 5px 6px;
+  font-size: 0.82rem;
+}

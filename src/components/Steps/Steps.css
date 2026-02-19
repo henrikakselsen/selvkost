@@ -1,0 +1,381 @@
+.step-content {
+  max-width: 100%;
+}
+
+.intro-banner {
+  background: linear-gradient(135deg, #0A2351 0%, #163a7a 100%);
+  color: #fff;
+  border-radius: 10px;
+  padding: 28px 32px;
+  margin-bottom: 28px;
+  box-shadow: 0 2px 12px rgba(10, 35, 81, 0.18);
+}
+
+.intro-title {
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  color: #fff;
+}
+
+.intro-text {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin: 0 0 10px 0;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.intro-text:last-child {
+  margin-bottom: 0;
+}
+
+.step-title {
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0A2351;
+  margin: 0 0 8px 0;
+}
+
+.step-description {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.9rem;
+  color: #4a5a73;
+  margin: 0 0 24px 0;
+  line-height: 1.5;
+}
+
+.card {
+  background: #E3EEFF;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px rgba(10, 35, 81, 0.06);
+}
+
+.readonly-card {
+  background: #eef2fa;
+  border: 1px solid #d5dff0;
+}
+
+.chart-card {
+  background: #fff;
+  border: 1px solid #d5dff0;
+}
+
+.card-title {
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0A2351;
+  margin: 0 0 14px 0;
+}
+
+.card-description {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.85rem;
+  color: #4a5a73;
+  margin: -8px 0 14px 0;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.85rem;
+  color: #0A2351;
+  cursor: pointer;
+  margin: 8px 0 12px 0;
+}
+
+.checkbox-label input[type="checkbox"] {
+  accent-color: #F5A63A;
+  width: 16px;
+  height: 16px;
+}
+
+.investment-card {
+  position: relative;
+}
+
+.investment-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.investment-name-input {
+  flex: 1;
+  min-width: 200px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #0A2351;
+  padding: 8px 12px;
+  border: 1.5px solid #c5d3e8;
+  border-radius: 6px;
+  outline: none;
+  background: #fff;
+}
+
+.investment-name-input:focus {
+  border-color: #F5A63A;
+}
+
+.investment-depreciation {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.depreciation-label {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.82rem;
+  color: #4a5a73;
+  white-space: nowrap;
+}
+
+.depreciation-select {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.85rem;
+  padding: 6px 10px;
+  border: 1.5px solid #c5d3e8;
+  border-radius: 6px;
+  background: #fff;
+  color: #0A2351;
+  outline: none;
+}
+
+.depreciation-select:focus {
+  border-color: #F5A63A;
+}
+
+.add-category-btn {
+  margin-bottom: 20px;
+}
+
+.readonly-cell {
+  padding: 5px 6px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.82rem;
+  color: #0A2351;
+  background: #eef2fa;
+  border: 1.5px solid #d5dff0;
+  border-radius: 0 0 4px 4px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.data-table-scroll {
+  overflow-x: auto;
+  margin: 0 -4px;
+  padding: 0 4px 4px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.82rem;
+  min-width: 800px;
+}
+
+.data-table th {
+  background: #0A2351;
+  color: #fff;
+  font-weight: 600;
+  padding: 8px 10px;
+  text-align: right;
+  white-space: nowrap;
+  font-size: 0.78rem;
+}
+
+.data-table th.row-label-cell {
+  text-align: left;
+  min-width: 180px;
+  position: sticky;
+  left: 0;
+  z-index: 1;
+}
+
+.data-table td {
+  padding: 7px 10px;
+  text-align: right;
+  border-bottom: 1px solid #e0e8f5;
+  white-space: nowrap;
+}
+
+.data-table td.row-label-cell {
+  text-align: left;
+  font-weight: 600;
+  color: #0A2351;
+  background: inherit;
+  position: sticky;
+  left: 0;
+  z-index: 1;
+}
+
+.data-table tbody tr:nth-child(even) {
+  background: #f7f9ff;
+}
+
+.data-table tbody tr:nth-child(even) td.row-label-cell {
+  background: #f7f9ff;
+}
+
+.data-table tbody tr:nth-child(odd) td.row-label-cell {
+  background: #eef2fa;
+}
+
+.data-table .total-row {
+  font-weight: 700;
+  background: #d5dff0 !important;
+}
+
+.data-table .total-row td {
+  border-bottom: 2px solid #0A2351;
+}
+
+.data-table .total-row td.row-label-cell {
+  background: #d5dff0 !important;
+}
+
+.data-table .highlight-row {
+  background: #fff8ec !important;
+}
+
+.data-table .highlight-row td.row-label-cell {
+  background: #fff8ec !important;
+}
+
+.data-table .deduction-row td {
+  color: #6b7d99;
+}
+
+.data-table .separator-row td {
+  padding: 2px;
+  border-bottom: 2px solid #c5d3e8;
+}
+
+.data-table .negative {
+  color: #d32f2f;
+}
+
+.key-value {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.key-label {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.9rem;
+  color: #4a5a73;
+}
+
+.key-value-text {
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0A2351;
+}
+
+.empty-state {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.9rem;
+  color: #6b7d99;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.summary-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 16px;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #d5dff0;
+}
+
+.summary-label {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.78rem;
+  color: #6b7d99;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.summary-value {
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0A2351;
+}
+
+/* SSB section */
+
+.ssb-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0 6px 0;
+  flex-wrap: wrap;
+}
+
+.btn-ssb {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.84rem;
+  font-weight: 600;
+  border: 1.5px solid #0A2351;
+  border-radius: 6px;
+  padding: 7px 16px;
+  cursor: pointer;
+  background: #fff;
+  color: #0A2351;
+  transition: all 0.15s;
+}
+
+.btn-ssb:hover:not(:disabled) {
+  background: #0A2351;
+  color: #fff;
+}
+
+.btn-ssb:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.ssb-error {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.82rem;
+  color: #d32f2f;
+  font-weight: 600;
+}
+
+.ssb-success {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.82rem;
+  color: #2e7d32;
+  font-weight: 600;
+}

@@ -1,0 +1,38 @@
+.year-grid {
+  margin-bottom: 16px;
+}
+
+.year-grid-label {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0A2351;
+  margin-bottom: 6px;
+}
+
+.year-grid-scroll {
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.year-grid-row {
+  display: flex;
+  gap: 4px;
+  min-width: max-content;
+}
+
+.year-grid-cell {
+  min-width: 90px;
+  flex: 1;
+}
+
+.year-grid-header {
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #0A2351;
+  text-align: center;
+  padding: 4px;
+  background: #d5dff0;
+  border-radius: 4px 4px 0 0;
+}
